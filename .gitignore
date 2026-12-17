@@ -1,0 +1,10 @@
+# 构建产物与依赖，不纳入仓库
+.tmp/
+.build/
+.venv/
+libs/
+wheels/
+dist/
+__pycache__/
+*.pyc
+debug.log
